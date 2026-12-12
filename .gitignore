@@ -1,0 +1,31 @@
+# Virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local secrets & Streamlit state
+.env
+.env.*
+.streamlit/credentials.toml
+.streamlit/machine_id_v4
+
+# Logs & JVM crash dumps
+*.log
+hs_err_pid*.log
+
+# Generated artifacts & heavy outputs
+/temp/
+/models/
+/outputs/
+/decision_tree_model/
+/random_forest_model/
+/encoded_categorical_data/
+encoded_categorical_data.csv
+visualizations/forest_fire_hotspot_map.html
+
+# OS junk
+.DS_Store
+Thumbs.db
